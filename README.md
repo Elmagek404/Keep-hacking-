@@ -17,4 +17,11 @@ Powerful Bug bounty Hunting Framework
 14. sublist3r
 15. lfi
 # Ensure that the previous tools installed on your machine and You can Access it publicly without navigating to the tool directory 
-# if any of the previous tool cannot be access publicly , freamework will be crash
+if any of the previous tool cannot be access publicly , freamework will be crash
+
+# Framework installation 
+```
+git clone https://github.com/Elmagek404/Keep-hacking-
+cd Keep-hacking-
+python3 demo.py --show-methodology
+```
