@@ -811,18 +811,18 @@ def Vulnerability_assesment(rate_limit=15,verbose=False,Timeout=10,level=1,risk=
         except KeyboardInterrupt:
             print_banner(isActive=False)
             print(red("[-] Framework terminated :("))
-    # open_redirect()
-    # IDOR_Dedection()
-    # Run_nuclie()
-    # Run_sqlmap()
+    open_redirect()
+    IDOR_Dedection()
+    Run_nuclie()
+    Run_sqlmap()
     dalfox()
 
 
 if __name__ =="__main__":
-    # subdomain_enumeration(wildcard_file,verbose=True if Verbose_mode else False)
-    # enumeration_result_file()
-    # Run_HTTPX(Rate,threads,verbose= True if Verbose_mode else False)
-    # crawling(Rate,time_out,threads,verbose=True if Verbose_mode else False)
-    # infromation_gathering(verbose=True if Verbose_mode else False)
+    subdomain_enumeration(wildcard_file,verbose=True if Verbose_mode else False)
+    enumeration_result_file()
+    Run_HTTPX(Rate,threads,verbose= True if Verbose_mode else False)
+    crawling(Rate,time_out,threads,verbose=True if Verbose_mode else False)
+    infromation_gathering(verbose=True if Verbose_mode else False)
     Vulnerability_assesment(Rate,verbose=True if Verbose_mode else False,tamper=tamper)
 
