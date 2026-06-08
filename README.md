@@ -24,5 +24,5 @@ if any of the previous tool cannot be access publicly , freamework will be crash
 git clone https://github.com/Elmagek404/Keep-hacking-
 cd Keep-hacking-
 pip install -r requirements.txt
-python3 demo.py --show-methodology
+python3 keep-hacking.py --show-methodology
 ```
