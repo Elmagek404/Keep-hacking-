@@ -19,6 +19,7 @@ Powerful Bug bounty Hunting Framework
 # Ensure that the previous tools installed on your machine and You can Access it publicly without navigating to the tool directory 
 if any of the previous tool cannot be access publicly , freamework will be crash
 
+> [!NOTE]
 > This project is not finished yet. till now can be used in Enumeration phase only
 
 # Framework installation 
